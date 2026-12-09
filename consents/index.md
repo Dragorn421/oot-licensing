@@ -131,6 +131,11 @@ serprex             | https://github.com/serprex             | 159546         | 
 nathan-casabieille  | https://github.com/nathan-casabieille  | 45129146       | [issue3_20260830.png](public/issue3/issue3_20260830.png)
 scudo005            | https://github.com/scudo005            | 96631443       | [issue3_20260830.png](public/issue3/issue3_20260830.png)
 Olvivi              | https://github.com/Olvivi              | 316740821      | [issue3_20260830.png](public/issue3/issue3_20260830.png)
+chasedream1129      | https://github.com/chasedream1129      | 36710631       | [issue3_20261209.png](public/issue3/issue3_20261209.png)
+Reonu               | https://github.com/Reonu               | 15913880       | [issue3_20261209.png](public/issue3/issue3_20261209.png)
+calgray             | https://github.com/calgray             | 7478405        | [issue3_20261209.png](public/issue3/issue3_20261209.png)
+paintskate8         | https://github.com/paintskate8         | 83521957       | [issue3_20261209.png](public/issue3/issue3_20261209.png)
+patr1k              | https://github.com/patr1k              | 1581549        | [issue3_20261209.png](public/issue3/issue3_20261209.png)
 
 Notes:
 
